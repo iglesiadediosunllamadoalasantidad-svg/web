@@ -1,0 +1,1014 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iglesia de Dios | Un Llamado a la Santidad</title>
+
+<style>
+:root {
+  --navy: #10233f;
+  --navy2: #18385d;
+  --gold: #d8b56d;
+  --cream: #f7f5ef;
+  --white: #fff;
+  --ink: #253247;
+  --muted: #667386;
+  --green: #25d366;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 9px;
+  font-size: 14px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: white;
+  box-shadow: 0 3px 18px #10233f18;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--navy);
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.brand-mark {
+  width: 45px;
+  height: 45px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.brand small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover { color: #a47b2e; }
+
+.hero {
+  min-height: 600px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  padding: 80px 22px;
+  background:
+  linear-gradient(110deg, rgba(8,23,44,.92), rgba(16,35,63,.65)),
+  url("https://images.unsplash.com/photo-1438032000597-4e7b6ab2b6b4?auto=format&fit=crop&w=1800&q=85")
+  center/cover;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+h1 span {
+  color: var(--gold);
+  display: block;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: auto auto 30px;
+  color: #eef2f7;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: .3s;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+section { padding: 85px 24px; }
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-head {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 45px;
+}
+
+.section-head .eyebrow { color: #a47b2e; }
+
+h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.section-head p { color: var(--muted); }
+
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+/* LOGO EN QUIÉNES SOMOS */
+
+.welcome-logo {
+  min-height: 370px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 28px #10233f0d;
+}
+
+.welcome-logo img {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  object-fit: contain;
+}
+
+.welcome-copy p {
+  color: var(--muted);
+  margin: 15px 0;
+}
+
+.verse {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 65px 25px;
+}
+
+.verse blockquote {
+  max-width: 850px;
+  margin: auto;
+  font-size: clamp(22px, 3vw, 30px);
+}
+
+.verse cite {
+  display: block;
+  color: var(--gold);
+  margin-top: 20px;
+  font-style: normal;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px #10233f0d;
+  border-top: 4px solid var(--gold);
+  transition: .3s;
+}
+
+.card:hover { transform: translateY(-7px); }
+
+.symbol {
+  font-size: 35px;
+  color: var(--gold);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.card p { color: var(--muted); }
+
+.schedule { background: #eef1f5; }
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--gold);
+}
+
+.service .day {
+  color: #a47b2e;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.service h3 {
+  color: var(--navy);
+  margin: 12px 0;
+}
+
+.service p { color: var(--muted); }
+
+.service .time {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--navy2);
+  margin-top: 10px;
+}
+
+/* LIDERAZGO */
+
+.leadership { background: var(--cream); }
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.leader-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px #10233f12;
+  border-bottom: 4px solid var(--gold);
+  transition: .3s;
+}
+
+.leader-card:hover {
+  transform: translateY(-6px);
+}
+
+.leader-card img {
+  display: block;
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.leader-info {
+  padding: 22px 18px 25px;
+  text-align: center;
+}
+
+.leader-info h3 {
+  color: var(--navy);
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.leader-info p {
+  color: #a47b2e;
+  font-weight: 600;
+}
+
+/* GALERÍA */
+
+.gallery { background: white; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  height: 250px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+/* UBICACIÓN */
+
+.location { background: #eef1f5; }
+
+.map-container {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px #10233f15;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.location-info {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.location-info p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+/* CONTACTO */
+
+.contact {
+  background: var(--navy2);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 { color: white; }
+
+.contact p {
+  max-width: 650px;
+  margin: 15px auto 25px;
+  color: #dce4ef;
+}
+
+/* REDES */
+
+.social {
+  background: white;
+  text-align: center;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.social-btn {
+  padding: 13px 25px;
+  background: var(--navy);
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.social-btn:hover {
+  background: var(--gold);
+  color: var(--navy);
+  transform: translateY(-3px);
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 200;
+  width: 60px;
+  height: 60px;
+  background: var(--green);
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 30px;
+  box-shadow: 0 5px 18px #0003;
+}
+
+/* PIE */
+
+footer {
+  background: #0a1729;
+  color: #b9c3d1;
+  padding: 28px;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer strong { color: var(--gold); }
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+  .nav { flex-direction: column; }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .welcome-grid,
+  .cards,
+  .schedule-grid,
+  .gallery-grid,
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero { min-height: 520px; }
+
+  .welcome-logo { min-height: 260px; }
+
+  .gallery-item { height: 280px; }
+
+  section { padding: 60px 20px; }
+
+  .map-container { height: 300px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  ✨ Un lugar para acercarte a Dios y crecer en Su amor ✨
+</div>
+
+<header>
+  <div class="nav">
+
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">✝</span>
+      <span>
+        Iglesia de Dios
+        <small>UN LLAMADO A LA SANTIDAD</small>
+      </span>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#mision">Misión y visión</a>
+      <a href="#cultos">Cultos</a>
+      <a href="#liderazgo">Liderazgo</a>
+      <a href="#galeria">Galería</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <div class="eyebrow">Bienvenidos a nuestra casa</div>
+
+    <h1>
+      Iglesia de Dios
+      <span>Un Llamado a la Santidad</span>
+    </h1>
+
+    <p>
+      Somos una familia de fe que busca adorar a Dios,
+      compartir el mensaje de Jesucristo y caminar juntos
+      en santidad, amor y esperanza.
+    </p>
+
+    <a class="btn" href="#nosotros">Conócenos</a>
+    <a class="btn btn-outline" href="#cultos">Ver horarios</a>
+  </div>
+</section>
+
+<!-- QUIÉNES SOMOS -->
+
+<section id="nosotros">
+  <div class="container welcome-grid">
+
+    <div class="welcome-logo">
+      <img
+        src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.42.58 AM.jpeg"
+        alt="Logo de Iglesia de Dios Un Llamado a la Santidad">
+    </div>
+
+    <div class="welcome-copy">
+      <div class="eyebrow">Quiénes somos</div>
+
+      <h2>Una iglesia, una familia en Cristo</h2>
+
+      <p>
+        En Iglesia de Dios "Un Llamado a la Santidad"
+        creemos que cada persona es valiosa para Dios.
+        Nos reunimos para aprender de Su Palabra,
+        fortalecer nuestra fe y servir a nuestra comunidad.
+      </p>
+
+      <p>
+        Queremos que cada visitante encuentre un ambiente
+        de amor, respeto, oración y comunión, donde pueda
+        dar nuevos pasos en su vida espiritual.
+      </p>
+
+      <a href="#contacto" class="btn">Visítanos</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- VERSÍCULO -->
+
+<div class="verse">
+  <blockquote>
+    "Sino, así como aquel que os llamó es santo,
+    sed también vosotros santos en toda vuestra
+    manera de vivir; porque escrito está:
+    Sed santos, porque yo soy santo."
+  </blockquote>
+  <cite>1 PEDRO 1:15-16</cite>
+</div>
+
+<!-- MISIÓN Y VISIÓN -->
+
+<section id="mision">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Nuestra esencia</div>
+      <h2>Misión y visión</h2>
+      <p>Guiados por la Palabra de Dios y el ejemplo de Jesucristo.</p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="symbol">✦</div>
+        <h3>Nuestra misión</h3>
+        <p>
+          Predicar el evangelio de Jesucristo,
+          formar discípulos y servir a las personas
+          con amor, viviendo una vida que honre a Dios.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">☼</div>
+        <h3>Nuestra visión</h3>
+        <p>
+          Ser una comunidad cristiana unida y comprometida,
+          que crezca espiritualmente y comparta la esperanza
+          de Cristo con todos.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">♡</div>
+        <h3>Nuestros valores</h3>
+        <p>
+          Fe, santidad, amor, oración, unidad,
+          servicio, respeto y compromiso con
+          la enseñanza bíblica.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- HORARIOS DE CULTOS -->
+
+<section class="schedule" id="cultos">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Te esperamos</div>
+      <h2>Horarios de culto</h2>
+      <p>
+        Ven a compartir con nosotros momentos de adoración,
+        oración, milagros y enseñanza de la Palabra de Dios.
+      </p>
+    </div>
+
+    <div class="schedule-grid">
+
+      <article class="service">
+        <div class="day">Lunes</div>
+        <h3>Culto de oración y milagros</h3>
+        <p>Una noche de fe y oración.</p>
+        <div class="time">6:00 p. m.</div>
+      </article>
+
+      <article class="service">
+        <div class="day">Martes</div>
+        <h3>Culto de mujeres</h3>
+        <p>Un tiempo especial de comunión.</p>
+        <div class="time">6:00 p. m.</div>
+      </article>
+
+      <article class="service">
+        <div class="day">Miércoles</div>
+        <h3>Culto general</h3>
+        <p>Adoración y Palabra de Dios.</p>
+        <div class="time">6:00 p. m.</div>
+      </article>
+
+      <article class="service">
+        <div class="day">Jueves</div>
+        <h3>Culto general</h3>
+        <p>Unidos en la presencia de Dios.</p>
+        <div class="time">6:00 p. m.</div>
+      </article>
+
+      <article class="service">
+        <div class="day">Domingo</div>
+        <h3>Culto general</h3>
+        <p>Servicio de adoración.</p>
+        <div class="time">9:30 a. m.</div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIDERAZGO EN EL NUEVO ORDEN -->
+
+<section class="leadership" id="liderazgo">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Personas que sirven con amor</div>
+      <h2>Nuestro liderazgo y servidores</h2>
+      <p>
+        Con gratitud presentamos a quienes sirven
+        y colaboran en nuestra congregación.
+      </p>
+    </div>
+
+    <div class="leadership-grid">
+
+      <!-- 1. PASTOR -->
+
+      <article class="leader-card">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-18 at 11.01.23 PM.jpeg"
+          alt="Manuel Márquez"
+          loading="lazy">
+
+        <div class="leader-info">
+          <h3>Manuel Márquez</h3>
+          <p>Pastor</p>
+        </div>
+      </article>
+
+      <!-- 2. PASTORA -->
+
+      <article class="leader-card">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-18 at 11.01.24 PM.jpeg"
+          alt="Elizabeth De Márquez"
+          loading="lazy">
+
+        <div class="leader-info">
+          <h3>Elizabeth De Márquez</h3>
+          <p>Pastora</p>
+        </div>
+      </article>
+
+      <!-- 3. DIACONIZA -->
+
+      <article class="leader-card">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-18 at 11.01.23 PM (2).jpeg"
+          alt="Elsa Avelar"
+          loading="lazy">
+
+        <div class="leader-info">
+          <h3>Elsa Avelar</h3>
+          <p>Diaconiza</p>
+        </div>
+      </article>
+
+      <!-- 4. PRESIDENTA SOCIEDAD DE MUJERES -->
+
+      <article class="leader-card">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-18 at 11.01.23 PM (1).jpeg"
+          alt="Gladis De Escobar"
+          loading="lazy">
+
+        <div class="leader-info">
+          <h3>Gladis De Escobar</h3>
+          <p>Presidenta de la sociedad de mujeres</p>
+        </div>
+      </article>
+
+      <!-- 5. DIACONIZA -->
+
+      <article class="leader-card">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-18 at 11.01.24 PM (1).jpeg"
+          alt="Anita Rendon"
+          loading="lazy">
+
+        <div class="leader-info">
+          <h3>Anita Rendon</h3>
+          <p>Diaconiza</p>
+        </div>
+      </article>
+
+      <!-- 6. TECLADISTA -->
+
+      <article class="leader-card">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 2.03.23 AM.jpeg"
+          alt="Omar Peñate"
+          loading="lazy">
+
+        <div class="leader-info">
+          <h3>Omar Peñate</h3>
+          <p>Tecladista</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+
+<section class="gallery" id="galeria">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Momentos especiales</div>
+      <h2>Nuestra galería</h2>
+      <p>
+        Compartimos algunos momentos de adoración,
+        comunión y actividades de nuestra congregación.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.26.47 AM (1).jpeg"
+          alt="Interior de la iglesia">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.26.47 AM.jpeg"
+          alt="Congregación reunida">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.27.30 AM.jpeg"
+          alt="Comunidad y convivencia">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.26.47 AM (4).jpeg"
+          alt="Actividad de la iglesia">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.30.15 AM.jpeg"
+          alt="Reunión comunitaria">
+      </div>
+
+      <div class="gallery-item">
+        <img
+          src="c:\Users\Moises\Downloads\WhatsApp Image 2026-12-19 at 3.26.47 AM (3).jpeg"
+          alt="Naturaleza">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+
+<section class="location" id="ubicacion">
+  <div class="container">
+
+    <div class="section-head">
+      <div class="eyebrow">Cómo llegar</div>
+      <h2>Encuéntranos</h2>
+      <p>
+        Nos encantará recibirte.
+        Visita nuestra congregación y comparte
+        con nosotros un tiempo de bendición.
+      </p>
+    </div>
+
+    <div class="map-container">
+      <iframe
+        src="https://maps.google.com/maps?q=Madre%20Tierra%20%232%2C%20Apopa%2C%20El%20Salvador&t=&z=16&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <div class="location-info">
+      <p>
+        📍 Madre Tierra #2, calle principal,
+        frente al Triángulo, Apopa, El Salvador.
+      </p>
+
+      <a
+        class="btn"
+        href="https://www.google.com/maps/search/?api=1&query=Madre+Tierra+%232+Apopa+El+Salvador"
+        target="_blank"
+        rel="noopener">
+        Cómo llegar
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACTO -->
+
+<section class="contact" id="contacto">
+  <div class="container">
+
+    <div class="eyebrow">Conéctate con nosotros</div>
+    <h2>¡Será una bendición recibirte!</h2>
+
+    <p>
+      Estamos aquí para compartir, orar y caminar
+      juntos en la fe. Puedes visitarnos o
+      comunicarte con nuestra congregación.
+    </p>
+
+    <a
+      class="btn"
+      href="https://wa.me/50375098499?text=Hola%2C%20quisiera%20obtener%20informacion%20sobre%20la%20iglesia"
+      target="_blank"
+      rel="noopener">
+      Escríbenos por WhatsApp
+    </a>
+
+  </div>
+</section>
+
+<!-- REDES SOCIALES -->
+
+<section class="social">
+  <div class="container">
+
+    <div class="eyebrow">Síguenos</div>
+    <h2>Nuestras redes sociales</h2>
+
+    <p>
+      Mantente informado sobre nuestras actividades,
+      cultos y mensajes de bendición.
+    </p>
+
+    <div class="social-links">
+
+      <a
+        class="social-btn"
+        href="https://www.facebook.com/profile.php?id=61573577135475"
+        target="_blank"
+        rel="noopener">
+        Facebook
+      </a>
+
+      <a
+        class="social-btn"
+        href="https://www.tiktok.com/@iglesia.un.llamado"
+        target="_blank"
+        rel="noopener">
+        TikTok
+      </a>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- WHATSAPP FLOTANTE -->
+
+<a
+  class="whatsapp"
+  href="https://wa.me/50375098499?text=Hola%2C%20quisiera%20informacion%20sobre%20la%20iglesia"
+  target="_blank"
+  rel="noopener"
+  aria-label="Contactar por WhatsApp">
+  ☎
+</a>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+  © <span id="year"></span>
+  <strong>Iglesia de Dios — Un Llamado a la Santidad</strong>
+  <p>Hecho con fe y amor. ✝</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
